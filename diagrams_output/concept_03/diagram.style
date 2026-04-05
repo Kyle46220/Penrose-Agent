@@ -1,0 +1,18 @@
+canvas {
+  width = 500
+  height = 400
+}
+forall Set s {
+  s.icon = Circle {
+    r : 80
+  }
+  s.text = Equation {
+    string : s.label
+    fontSize : "18px"
+  }
+  ensure contains(s.icon, s.text)
+}
+forall Set a; Set b
+where Overlapping(a, b) {
+  ensure overlapping(a.icon, b.icon)
+}

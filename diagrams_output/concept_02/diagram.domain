@@ -1,0 +1,2 @@
+type Node
+predicate Connected(Node a, Node b)

@@ -1,0 +1,21 @@
+canvas {
+  width = 600
+  height = 400
+}
+forall Node n {
+  n.icon = Circle {
+    r : 25
+  }
+  n.text = Equation {
+    string : n.label
+    fontSize : "14px"
+  }
+  ensure contains(n.icon, n.text)
+}
+forall Node a; Node b
+where Connected(a, b) {
+  edge = Line {
+    start : a.icon.center
+    end : b.icon.center
+  }
+}

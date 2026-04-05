@@ -1,0 +1,23 @@
+canvas {
+  width = 800
+  height = 300
+}
+forall Step s {
+  s.icon = Rectangle {
+    width : 120
+    height : 40
+  }
+  s.text = Equation {
+    string : s.label
+    fontSize : "16px"
+  }
+  ensure contains(s.icon, s.text)
+}
+forall Step a; Step b
+where Next(a, b) {
+  edge = Line {
+    start : a.icon.center
+    end : b.icon.center
+  }
+  ensure lessThan(a.icon.center[0], b.icon.center[0])
+}

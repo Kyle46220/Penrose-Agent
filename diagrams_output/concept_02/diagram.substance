@@ -1,0 +1,4 @@
+Node X, Y, Z
+Connected(X, Y)
+Connected(Y, Z)
+AutoLabel All

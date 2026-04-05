@@ -1,0 +1,2 @@
+type Set
+predicate Overlapping(Set a, Set b)
